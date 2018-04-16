@@ -18,4 +18,4 @@ Admin can add new deals into the website. If any of the item price changes then 
 The existing deals are shown in the grid- Favorite deals page 
 
 ## Video and PPt link:
-![](https://github.com/khemasree/Hackathon_Seekers/tree/master/Video%20%26%20PPT)
+(https://github.com/khemasree/Hackathon_Seekers/tree/master/Video%20%26%20PPT)
